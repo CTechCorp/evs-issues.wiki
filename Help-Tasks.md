@@ -3,7 +3,9 @@
     - [ ] Saving a Custom Window Layout
     - [ ] Loading or reverting a Custom Window Layout
   - [ ] Mention and link layout saving and loading in Options
-
+  - [ ] Split color into 2 topics (https://ctech.clickhelp.co/articles/#!project-evs/color-options-for-applications)
+    - Theming
+    - Application Coloring
 - [ ] Properties
   - [ ] Add application favorites section
  
