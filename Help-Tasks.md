@@ -6,6 +6,7 @@
   - [ ] Split color into 2 topics (https://ctech.clickhelp.co/articles/#!project-evs/color-options-for-applications)
     - Theming
     - Application Coloring
+ - [ ] Menu should show backstage (Info/New/Open/Options/To Presentation/ etc)
 - [ ] Properties
   - [ ] Add application favorites section
  
